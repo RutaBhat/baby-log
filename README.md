@@ -8,9 +8,16 @@ I built it during my maternity leave because I needed it myself. It's a small pr
 
 ## Screenshots
 <p>
-  <img src="screenshots/1-home.jpg" alt="Home screen with time since last feed, today's totals and quick-log buttons" width="260">
-  <img src="screenshots/2-appointments.jpg" alt="Appointments tab with upcoming and past visits for baby and parent" width="260">
-  <img src="screenshots/3-log-a-feed.jpg" alt="Logging a bottle feed" width="260">
+  <img src="screenshots/1-home.jpg" alt="Home screen with time since last feed, today's totals and quick-log buttons" width="200">
+  <img src="screenshots/4-insights.jpg" alt="Insights tab with baby age, what to expect next month, and weekly averages" width="200">
+  <img src="screenshots/2-appointments.jpg" alt="Appointments tab with upcoming and past visits for baby and parent" width="200">
+  <img src="screenshots/6-log-list.jpg" alt="Log list with a sentence for each entry" width="200">
+  <img src="screenshots/7-reports-day.jpg" alt="Reports tab, day view with a 24-hour timeline" width="200">
+  <img src="screenshots/8-reports-week.jpg" alt="Reports tab, week at a glance" width="200">
+  <img src="screenshots/9-insights-charts.jpg" alt="Insights charts with quick stats and average lines" width="200">
+  <img src="screenshots/10-chart-drilldown.jpg" alt="Tapping a bar shows that day with stats and entries" width="200">
+  <img src="screenshots/5-growth.jpg" alt="Growth card with weight and length trend" width="200">
+  <img src="screenshots/3-more-activities.jpg" alt="More activities: solids, medication, temperature, tummy time and more" width="200">
 </p>
 
 *Screenshots use sample data.*
@@ -19,12 +26,24 @@ I built it during my maternity leave because I needed it myself. It's a small pr
 In the first weeks, both parents need to answer the same questions at 3 a.m.: *When was the last feed? Which side? Did anyone change a diaper? When is the next check-up?* Texting each other or using a notes app breaks down fast, and many tracker apps are ad-heavy, locked behind subscriptions, or can't be shared easily.
 
 ## What it does
-- **One-tap logging** for feeds (left, right, bottle with amount), diapers (wet, dirty, both), sleep, pumping, medication and notes
-- **Timers** for breast feeds and sleep, with manual entry as a fallback
-- **"Time since last feed"** as the largest thing on the screen, plus today's totals
+- **One-tap logging:** a diaper is one tap to pick the type and it saves instantly; sleep is tap to start, tap to stop (hold to log a past sleep); every save shows an **Undo**
+- **Feeds** (left, right, bottle with amount), with the app suggesting which breast is next
+- **More activities:** solids, medication (with a "next dose in…" countdown on the home screen), temperature (°F/°C, fever flag), tummy time, bath, pumping and notes
+- **Timers** for breast feeds, sleep and tummy time, with manual entry as a fallback
+- **"Time since last feed"** as the largest thing on the screen, with your usual feeding gap, last diaper, awake/asleep time and who logged it
+- **Calendar reminders:** one tap adds a "feed?" or "next dose" alert to the phone's calendar, which rings even when the app is closed
+- **Partner invite card** and a live/offline indicator so both parents trust what they see
 - **Appointments** for baby and parent, with notes, mark-as-done, and "Add to calendar" (with a reminder)
+- **Growth tracking:** log weight, length and head size at check-ups; Insights shows the latest values, change since last time, average weekly gain and a trend chart (your own measurements, no made-up percentiles)
+- **Age and what to expect:** set a birth date and the home screen shows age in weeks and months; Insights adds a "what to expect next month" card of typical milestones, with a not-medical-advice note
+- **Tappable charts:** each Insights chart shows quick stats (average, best day, total) and a dashed average line; tap a bar to see that day's stats and entries, and tap an entry to edit it
+- **Insights:** 7-day and 30-day views with a plain-English summary ("about 8 feeds a day, roughly every 3 hours"), averages, and charts for feeds, sleep, diapers and feeds by time of day, so patterns are visible without scrolling the log
 - **Shared family log:** each parent has their own login; one creates the family and shares an 8-character invite code, and everyone who joins sees the same data, live
 - **Join a different family:** if someone ends up in the wrong family log, they can switch with a code from Settings and optionally bring their existing entries along
+- **Reports tab:** switch between Day (24-hour timeline), Week (every day at a glance), List (full history by day) and Summary (totals and daily averages)
+- **Readable log:** each entry is a plain sentence ("Baby had a 4.1 oz bottle") with a time range, grouped by day
+- **Less scrolling:** quick-log buttons sit in one row near the top, each showing how long ago it last happened ("Feed 59m ago"); the log shows just today, with "Show earlier" for older days
+- **A calm, app-like design:** bottom tab bar, a hero card with the time since last feed, icon tiles for quick logging, light and dark modes
 - **Baby photo** on the home screen
 - **Works offline** and syncs when the connection returns
 - **Export:** CSV and JSON backup
@@ -60,10 +79,10 @@ In the first weeks, both parents need to answer the same questions at 3 a.m.: *W
 Data is stored in the Firebase project of whoever deploys the app. With the included rules, only signed-in members of a family can read that family's data, and invite codes can only be looked up by exact match.
 
 ## What I'd do next
-- Growth chart and weight tracking
+- Percentile curves on the growth chart (needs the official WHO tables, verified)
 - Vaccination schedule with reminders
 - Pattern insights (average gap between feeds, longest sleep stretch)
-- Push notifications for upcoming appointments
+- True push notifications (needs a small server, so a paid Firebase plan); calendar reminders cover this for now
 - Remove-member controls and a clearer first-run choice between "create" and "join"
 - Shared running timers across both phones
 

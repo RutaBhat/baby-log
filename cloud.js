@@ -113,6 +113,7 @@ export function createCloud(cfg) {
     putAppt: r => setDoc(doc(db, 'families', fid, 'appts', r.id), r),
     delAppt: id => deleteDoc(doc(db, 'families', fid, 'appts', id)),
     setBabyName: name => updateDoc(doc(db, 'families', fid), {babyName: name}),
+    setBirth: d => updateDoc(doc(db, 'families', fid), {birth: d || ''}),
     setPhoto: dataUrl => updateDoc(doc(db, 'families', fid), {photo: dataUrl}), // small (~20KB) resized JPEG
     async clearEntries() {
       const s = await getDocs(col('entries'));
