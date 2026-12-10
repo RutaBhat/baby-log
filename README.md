@@ -8,16 +8,16 @@ I built it during my maternity leave because I needed it myself. It's a small pr
 
 ## Screenshots
 <p>
-  <img src="screenshots/1-home.jpg" alt="Home screen with time since last feed, today's totals and quick-log buttons" width="200">
-  <img src="screenshots/4-insights.jpg" alt="Insights tab with baby age, what to expect next month, and weekly averages" width="200">
-  <img src="screenshots/2-appointments.jpg" alt="Appointments tab with upcoming and past visits for baby and parent" width="200">
-  <img src="screenshots/6-log-list.jpg" alt="Log list with a sentence for each entry" width="200">
-  <img src="screenshots/7-reports-day.jpg" alt="Reports tab, day view with a 24-hour timeline" width="200">
-  <img src="screenshots/8-reports-week.jpg" alt="Reports tab, week at a glance" width="200">
-  <img src="screenshots/9-insights-charts.jpg" alt="Insights charts with quick stats and average lines" width="200">
-  <img src="screenshots/10-chart-drilldown.jpg" alt="Tapping a bar shows that day with stats and entries" width="200">
-  <img src="screenshots/5-growth.jpg" alt="Growth card with weight and length trend" width="200">
-  <img src="screenshots/3-more-activities.jpg" alt="More activities: solids, medication, temperature, tummy time and more" width="200">
+  <img src="screenshots/1-home.jpg" alt="Home: time since last feed, today's totals, one-tap logging and today's log" width="190">
+  <img src="screenshots/7-reports-day.jpg" alt="Reports, day view with a 24-hour timeline" width="190">
+  <img src="screenshots/8-reports-week.jpg" alt="Reports, week at a glance" width="190">
+  <img src="screenshots/4-insights.jpg" alt="Insights: baby age and what to expect next month" width="190">
+</p>
+<p>
+  <img src="screenshots/5-growth.jpg" alt="Growth trend and weekly averages" width="190">
+  <img src="screenshots/9-insights-charts.jpg" alt="Tappable charts with quick stats and average lines" width="190">
+  <img src="screenshots/10-chart-drilldown.jpg" alt="Tapping a bar shows that day's stats and entries" width="190">
+  <img src="screenshots/2-appointments.jpg" alt="Appointments for baby and parent" width="190">
 </p>
 
 *Screenshots use sample data.*
